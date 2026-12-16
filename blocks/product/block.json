@@ -1,0 +1,19 @@
+{
+  "apiVersion": 3,
+  "name": "jimmy-affiliate-box/product",
+  "title": "Affiliate Box",
+  "description": "登録済み商品、販売サイトボタン、クーポンを表示します。",
+  "category": "widgets",
+  "icon": "cart",
+  "textdomain": "jimmy-affiliate-box",
+  "supports": { "html": false },
+  "usesContext": ["postId"],
+  "attributes": {
+    "productId": { "type": "integer", "default": 0 },
+    "instanceId": { "type": "string", "default": "" },
+    "inlineProduct": { "type": "object" },
+    "settingsVersion": { "type": "integer", "default": 1 },
+    "overrides": { "type": "object", "default": {} }
+  },
+  "editorScript": "jab-editor"
+}
