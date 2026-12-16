@@ -1,0 +1,21 @@
+# Local files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+.env
+.env.*
+*.key
+*.pem
+*.sql
+*.sql.gz
+*.csv
+*.zip
+wp-config.php
+node_modules/
+vendor/
+__pycache__/
+dist/
+work/
+outputs/
